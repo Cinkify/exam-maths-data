@@ -1,0 +1,107 @@
+﻿unit,specification point,topic,papers it came up in,papers read,question parts,marks of those questions
+P1,2.1,Equation of a straight line,23,23,82,254
+P1,2.2,Parallel and perpendicular lines,23,23,40,135
+P1,3.1,"Sine rule, cosine rule and area",23,23,49,152
+P1,3.2,"Radians, arcs and sectors",23,23,68,201
+P1,3.3,Trigonometric graphs,21,23,78,120
+P1,4.1,The derivative as a gradient,20,23,40,127
+P1,4.2,Differentiating powers of x,23,23,41,134
+P1,4.3,Tangents and normals,23,23,46,160
+P1,5.1,Indefinite integration,23,23,42,210
+P1,5.2,Integrating powers of x,23,23,42,210
+P1,1.1,Laws of indices,23,23,88,320
+P1,1.2,Surds,22,23,51,171
+P1,1.3,Quadratic functions and graphs,18,23,25,56
+P1,1.4,The discriminant,19,23,20,91
+P1,1.5,Completing the square and solving quadratics,23,23,89,309
+P1,1.6,Simultaneous equations,22,23,53,199
+P1,1.7,Interpreting inequalities graphically,16,23,23,58
+P1,1.8,Representing inequalities graphically,14,23,14,37
+P1,1.9,Solving linear and quadratic inequalities,21,23,27,98
+P1,1.10,Manipulating polynomials,23,23,86,314
+P1,1.11,Sketching curves and intersections,22,23,90,226
+P1,1.12,Transformations of graphs,23,23,80,160
+P2,1.1,Structure of proof,16,22,22,73
+P2,1.2,Proof by exhaustion,10,22,10,34
+P2,1.3,Counter-examples,10,22,10,15
+P2,2.1,"Algebraic division, Factor and Remainder Theorems",22,22,65,175
+P2,3.1,Equation of a circle,22,22,64,174
+P2,4.1,Sequences and recurrence relations,13,22,28,63
+P2,4.2,Arithmetic sequences and series,20,22,43,112
+P2,4.3,"Increasing, decreasing and periodic sequences",6,22,12,28
+P2,4.4,Geometric sequences and series,22,22,50,145
+P2,4.5,Binomial expansion for positive integer n,22,22,44,140
+P2,5.1,Exponential graphs (y = a^x),8,22,10,22
+P2,5.2,Laws of logarithms,22,22,50,169
+P2,5.3,Equations of the form a^x = b,17,22,22,75
+P2,6.1,Trigonometric identities,22,22,32,125
+P2,6.2,Solving trigonometric equations in an interval,22,22,40,162
+P2,7.1,"Stationary points, increasing and decreasing functions, optimisation",22,22,52,165
+P2,8.1,Evaluating definite integrals,21,22,45,156
+P2,8.2,Area under a curve and between curves,20,22,29,113
+P2,8.3,The trapezium rule,21,22,41,101
+P3,4.1,Standard derivatives,17,19,35,118
+P3,4.2,"Product, quotient and chain rules",19,19,66,229
+P3,4.3,Using dy/dx = 1/(dx/dy),14,19,27,92
+P3,4.4,Exponential growth and decay,18,19,58,138
+P3,5.1,Standard integrals,11,19,14,57
+P3,5.2,Integration by recognition,17,19,24,80
+P3,6.1,Locating roots by sign change,14,19,14,29
+P3,6.2,Iterative methods,19,19,45,82
+P3,1.1,Rational expressions,17,19,23,76
+P3,1.2,"Functions, composites and inverses",19,19,66,157
+P3,1.3,The modulus function,19,19,65,160
+P3,1.4,Combined transformations,13,19,22,43
+P3,2.1,"Sec, cosec, cot and inverse trig functions",19,19,39,131
+P3,2.2,"Identities with sec, cosec and cot",11,19,15,64
+P3,2.3,"Addition, double angle and R cos(θ ± α)",19,19,81,246
+P3,3.1,The function e^x,13,19,21,36
+P3,3.2,The function ln x,19,19,48,147
+P3,3.3,Logarithmic graphs,16,19,37,87
+P4,1.1,Proof by contradiction,18,18,21,81
+P4,2.1,Partial fractions,18,18,20,76
+P4,3.1,Parametric equations,18,18,30,91
+P4,4.1,Binomial series for rational n,18,18,45,124
+P4,5.1,Implicit and parametric differentiation,18,18,53,228
+P4,5.2,Forming differential equations and connected rates,14,18,24,79
+P4,6.1,Volumes of revolution,18,18,25,113
+P4,6.2,Integration by substitution and by parts,18,18,42,209
+P4,6.3,Integration with partial fractions,15,18,17,92
+P4,6.4,Separable differential equations,18,18,30,132
+P4,6.5,Area under a parametric curve,9,18,12,53
+P4,7.1,Vectors in 2D and 3D,0,18,0,0
+P4,7.2,Magnitude and unit vectors,15,18,20,63
+P4,7.3,Vector operations,10,18,14,40
+P4,7.4,Position vectors,12,18,19,52
+P4,7.5,Distance between two points,8,18,9,26
+P4,7.6,Vector equations of lines,18,18,32,102
+P4,7.7,The scalar product,18,18,22,85
+S1,4.1,Scatter diagrams and linear regression,17,17,53,131
+S1,4.2,"Explanatory and response variables, prediction",16,17,42,61
+S1,4.3,Product moment correlation coefficient,17,17,41,87
+S1,5.1,Discrete random variables,11,17,19,56
+S1,5.2,Probability and cumulative distribution functions,16,17,44,119
+S1,5.3,Mean and variance of a discrete random variable,17,17,57,149
+S1,5.4,Discrete uniform distribution,5,17,15,23
+S1,6.1,The Normal distribution,17,17,70,220
+S1,1.1,Statistical modelling,5,17,6,12
+S1,2.1,"Histograms, stem and leaf, box plots",17,17,47,112
+S1,2.2,"Mean, median and mode",17,17,52,105
+S1,2.3,"Variance, standard deviation and interpercentile ranges",17,17,50,121
+S1,2.4,Skewness and outliers,16,17,37,95
+S1,3.1,Elementary probability,9,17,17,39
+S1,3.2,Conditional and complementary events,17,17,64,170
+S1,3.3,Independent events,14,17,24,73
+S1,3.4,"Sum and product laws, trees and Venn diagrams",17,17,100,258
+M1,4.1,Force and Newton's laws,15,18,29,124
+M1,4.2,Connected particles,18,18,60,237
+M1,4.3,Momentum and impulse,18,18,42,127
+M1,4.4,Friction in motion,15,18,27,150
+M1,5.1,Resolving forces,18,18,49,240
+M1,5.2,Equilibrium of a particle,17,18,39,175
+M1,5.3,Friction in equilibrium,15,18,23,117
+M1,6.1,Moments,18,18,35,140
+M1,1.1,Modelling in mechanics,9,18,15,28
+M1,2.1,"Magnitude, direction and resultants",18,18,55,206
+M1,2.2,"Vectors for displacement, velocity and force",18,18,75,259
+M1,3.1,Constant acceleration,18,18,125,451
