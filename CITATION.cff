@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+type: dataset
+title: "Exam maths data"
+authors:
+  - name: Cinkify
+    website: "https://cinkify.com"
+date-released: 2026-12-30
+license: CC-BY-4.0
+url: "https://cinkify.com/a-level-maths/what-comes-up/"
+keywords: [mathematics, exams, "International A Level", PAU, education]
